@@ -2,7 +2,7 @@
 
 我刚开始学 AI 和编程，还是个小白。这里的 **Echo 和三个插件，都是我用 AI 做出来的**。
 
-我最想试试的是，能不能把生活里做过的小事，变成游戏世界里看得见的变化。
+我最想试试的是，把自己感兴趣的想象在努力下实现出来。
 
 ## [知识回响 · Echo Cleo](https://github.com/xiaohuo130/echo-cleo)
 
@@ -22,4 +22,4 @@
 - [dsh-memory-evolve](https://github.com/xiaohuo130/dsh-memory-evolve)　让 AI 记住项目里的约定，整理待办，下次接着做。
 - [dsh-think-in-chinese](https://github.com/xiaohuo130/dsh-think-in-chinese)　给模型加一个语言偏好设置，可以选中文、英文，或者关掉。
 
-有看不懂的步骤、用着别扭的地方，欢迎在对应项目的 **Issues** 里告诉我。哪怕只有一句「我在这里卡住了」，也能帮我找到下次该改的地方。
+如果有不好的地方，和各位的对我的东西想法，欢迎在对应项目的 **Issues** 里告诉我。哪怕只有一句吐槽，都可能成为我的灵感。
